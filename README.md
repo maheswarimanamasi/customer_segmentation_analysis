@@ -1,162 +1,179 @@
-Customer Segmentation Analysis
-______________________________
+# 📊 Customer Segmentation Analysis using K-Means Clustering
 
-**Project Overview**
+## 📌 Project Overview
 
+This project performs **Customer Segmentation** using the **K-Means Clustering** algorithm. It analyzes customer demographics and purchasing behavior to divide customers into meaningful groups that can help businesses create targeted marketing strategies.
 
-Customer Segmentation Analysis is a Machine Learning project that groups customers into different segments based on their purchasing behavior. The project uses the K-Means Clustering algorithm to identify customer groups and provide business insights for targeted marketing strategies.
+The project also includes an interactive **Streamlit Web Application** for exploring the dataset, visualizations, clustering results, and business insights. :contentReference[oaicite:0]{index=0}
 
-**Objective**
-_______________
+---
 
-The main objective of this project is to:
+## 🎯 Objectives
 
-- Analyze customer demographic and purchasing data.
-- Identify customer segments using clustering techniques.
-- Understand customer behavior patterns.
-- Provide business recommendations based on customer groups.
+- Analyze customer demographics
+- Explore customer spending behavior
+- Perform customer segmentation using K-Means Clustering
+- Visualize customer groups
+- Generate business insights for marketing decisions
 
-**Dataset Information**
-__________________________
+---
 
-Dataset: Mall Customers Dataset
+## 📂 Dataset
 
-##Features:
-___________
+**Dataset:** Mall Customers Dataset
+
+Features:
+
 - CustomerID
 - Gender
 - Age
 - Annual Income (k$)
-- Spending Score (1-100)
+- Spending Score (1–100)
 
-Total Records: 200
+Rows: **200**
 
-Missing Values: 0
+Columns: **5**
 
-Duplicate Records: 0
+---
 
-Tools and Technologies
+## 🛠 Technologies Used
 
 - Python
 - Pandas
 - NumPy
 - Matplotlib
 - Seaborn
-- Scikit-Learn
-- Jupyter Notebook
-- GitHub
+- Scikit-learn
+- Streamlit
 
-Project Workflow
-_________________
+---
 
-1. Data Collection
+## 📈 Exploratory Data Analysis (EDA)
 
-Loaded customer data from the Mall Customers dataset.
-
-2. Data Cleaning
-
-- Checked missing values
-- Checked duplicate records
-- Verified data types
-
-3. Exploratory Data Analysis
-
-Performed:
-
-- Age Distribution Analysis
-- Gender Distribution Analysis
-- Income Distribution Analysis
-- Spending Score Analysis
-- Correlation Analysis
-
-4. Feature Selection
-
-Selected:
-
-- Annual Income (k$)
-- Spending Score (1-100)
-
-for customer clustering.
-
-5. K-Means Clustering
-
-Applied the K-Means Clustering algorithm to divide customers into five different groups.
-
-6. Cluster Visualization
-
-Created scatter plots to visualize customer segments and understand spending behavior.
-
-Generated Visualizations
+The project includes the following visualizations:
 
 - Age Distribution
 - Gender Distribution
-- Income Distribution
+- Annual Income Distribution
 - Spending Score Distribution
 - Correlation Heatmap
-- Elbow Method Graph
-- Customer Segmentation Plot
+- Elbow Method for Optimal Clusters
 
-**Key Insights**
-________________
+---
 
-1. High-income customers with high spending scores are premium customers.
-2. High-income customers with low spending scores can be targeted through promotional campaigns.
-3. Low-income customers with high spending scores are potential loyal customers.
-4. Different customer groups require different marketing strategies.
-5. Customer segmentation helps improve business decision-making.
+## 🤖 Machine Learning
 
-**Business Recommendations**
-_____________________________
+Algorithm Used:
 
-- Provide loyalty rewards for premium customers.
-- Offer personalized promotions to potential customers.
-- Create targeted marketing campaigns for each customer segment.
-- Improve customer retention strategies based on segment behavior.
+- K-Means Clustering
 
-**Project Structure**
-____________________
-Customer_Segmentation_Analysis/
+Steps:
 
+1. Load Dataset
+2. Data Cleaning
+3. Feature Selection
+4. Data Scaling
+5. Determine Optimal K using Elbow Method
+6. Train K-Means Model
+7. Predict Customer Clusters
+8. Visualize Segments
+
+---
+
+## 🌐 Streamlit Application
+
+The application contains the following pages:
+
+- 🏠 Home
+- 📂 Dataset
+- 📊 Exploratory Data Analysis
+- 🎯 Customer Segmentation
+- 📋 Cluster Summary
+- 💼 Business Insights
+
+---
+
+## 📁 Project Structure
+
+```
+customer_segmentation_analysis/
+│
+├── app.py
 ├── customer_segmentation.ipynb
-
 ├── Mall_Customers.csv
-
-├── README.md
-
-├── report.pdf
-
 ├── requirements.txt
+├── README.md
+│
+├── images/
+│   ├── age_distribution.png
+│   ├── gender_distribution.png
+│   ├── income_distribution.png
+│   ├── spending_score_distribution.png
+│   ├── elbow_method.png
+│   ├── correlation_heatmap.png
+│   └── customer_clusters.png
+```
 
-└── images/
+---
 
-  ├── age_distribution.png
+## ▶️ How to Run
 
-  ├── gender_distribution.png
+### Clone Repository
 
-  ├── income_distribution.png
+```bash
+git clone https://github.com/YOUR_USERNAME/customer_segmentation_analysis.git
+```
 
-  ├── spending_score_distribution.png
+### Install Dependencies
 
-  ├── correlation_heatmap.png
-
-  ├── elbow_method.png
-
-  └── customer_clusters.png
-
-How to Run
-____________
-
-1. Clone the repository.
-2. Install required libraries using:
-
+```bash
 pip install -r requirements.txt
+```
 
-3. Open the Jupyter Notebook.
-4. Run all cells.
-5. Review generated visualizations and insights.
+### Run the Application
 
-Conclusion
-____________
+```bash
+streamlit run app.py
+```
 
+---
 
-This project demonstrates how Machine Learning can be used to identify customer segments and generate valuable business insights. Customer segmentation helps organizations improve marketing effectiveness, customer satisfaction, and overall business performance.
+## 📊 Business Insights
+
+- High-income & high-spending customers are premium customers.
+- High-income & low-spending customers require targeted promotions.
+- Young customers with high spending can be targeted with loyalty programs.
+- Low-income customers respond well to discount-based campaigns.
+
+---
+
+## 📷 Screenshots
+
+Include screenshots of:
+
+- Home Page
+- Dataset Page
+- EDA
+- Customer Segmentation
+- Cluster Summary
+- Business Insights
+
+---
+
+## 👩‍💻 Author
+
+**Maheswari**
+
+B.Tech – Computer Science and Engineering
+
+Python | Data Analytics | Machine Learning
+
+---
+
+## ⭐ Future Improvements
+
+- Deploy on Streamlit Community Cloud
+- Add downloadable reports
+- Implement DBSCAN and Hierarchical Clustering
+- Add interactive Plotly visualizations
+- Include customer prediction for new users
